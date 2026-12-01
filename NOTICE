@@ -1,0 +1,14 @@
+Qt Cocoa Bridge
+Extracted in 2026 from a local Linux application compatibility project.
+Original bridge code is made available under Apache-2.0.
+
+Derived X.Org arc and wide-line algorithms retain their original notices in
+XORG-ARC-NOTICE.txt, XORG-WIDE-LINE-NOTICE.txt and source headers. These files
+remain under their stated permissive licenses.
+src/assets/Xrender.h retains its SuSE permissive notice.
+src/assets/cursor.pcf.gz is the X.Org cursor-misc font; its embedded copyright
+states that these glyphs are unencumbered. See src/assets/README.md.
+
+Qt and the Linux/X11/FreeType/pixman SDK and runtime are external dependencies,
+not redistributed in this repository. Their terms apply to supplied copies.
+No Gaussian/GaussView executable, library, Apple font or Rosetta binary is included.

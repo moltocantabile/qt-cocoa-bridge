@@ -1,0 +1,36 @@
+QDialog {
+    background-color: #f6f8fb;
+    color: #263241;
+}
+
+QLineEdit, QSpinBox, QDoubleSpinBox {
+    background-color: #ffffff;
+    border: 1px solid #ccd7e5;
+    border-radius: 4px;
+    padding: 3px 5px;
+    selection-background-color: #3268ba;
+    selection-color: #ffffff;
+}
+QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border-color: #4c82ca;
+}
+QDialog QPushButton {
+    background-color: #edf2f9;
+    border: 1px solid #cbd7e6;
+    border-radius: 5px;
+    padding: 5px 12px;
+}
+QDialog QPushButton:hover {
+    background-color: #e1ecfa;
+    border-color: #aac2e3;
+}
+QDialog QPushButton:default {
+    background-color: #3268ba;
+    border-color: #3268ba;
+    color: #ffffff;
+}
+QDialog QPushButton:disabled {
+    background-color: #edf1f6;
+    border-color: #dae2ec;
+    color: #748093;
+}

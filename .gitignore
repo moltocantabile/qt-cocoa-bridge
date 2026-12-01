@@ -1,0 +1,8 @@
+build/
+.sdk/
+.runs/
+__pycache__/
+*.pyc
+.DS_Store
+local-config.json
+.codebase-memory/

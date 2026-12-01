@@ -1,0 +1,11 @@
+name: Source checks
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m py_compile tools/*.py adapters/gaussview/*.py
+      - run: python3 tools/build.py --help && python3 tools/run.py --help
